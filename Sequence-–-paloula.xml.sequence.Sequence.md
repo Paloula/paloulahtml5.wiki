@@ -20,3 +20,5 @@ Sequence ändert also nicht die tatsächliche Reihenfolge im XML-Dokument, sonde
 Die Instanz eines Objekts wird im einfachsten Fall folgendermaßen erzeugt:
 Sequence sequence = new Sequence(exampleDocument);
 wobei  exampleDocument ein JDom2-Document (org.jdom2.Document) ist.
+
+[Weitere Informationen in der Doku.](https://github.com/Paloula/paloulahtml5/blob/master/documentation/Tutorial%20Sequence.docx)
